@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Counter App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔢</text></svg>">
+</head>
+<body>
+     <div class="card">
+        <div class="title"><span>⭐</span>COUNTER</div>
+        <div class="subtitle">Track Your Numbers With Style</div>
+
+        <div class="counter-box">
+            <div id="count">0</div>
+            <div class="status-text" id="statusText">Ready to count! 🚀</div>
+        </div>
+
+        <div class="buttons">
+            <button class="btn decrease" id="decreaseBtn">
+                <span class="btn-icon">➖</span>
+                Decrease
+            </button>
+            <button class="btn reset" id="resetBtn">
+                <span class="btn-icon">🔄</span>
+                Reset
+            </button>
+            <button class="btn increase" id="increaseBtn">
+                <span class="btn-icon">➕</span>
+                Increase
+            </button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
